@@ -24,7 +24,7 @@ export NPM_CONFIG_USERCONFIG="$XDG_CONFIG_HOME"/npm/npmrc
 export GRADLE_USER_HOME="$XDG_DATA_HOME"/gradle
 export ANDROID_USER_HOME="$XDG_DATA_HOME"/android
 export ANDROID_EMULATOR_HOME="$ANDROID_USER_HOME"
-export ANDROID_AVD_HOME="$ANDROID_USER_HOME"/avd
+export ANDROID_AVD_HOME="$XDG_CONFIG_HOME"/.android/avd
 
 export TERMINFO="$XDG_DATA_HOME"/terminfo
 export TERMINFO_DIRS="$XDG_DATA_HOME"/terminfo:/usr/share/terminfo
