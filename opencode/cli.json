@@ -3,6 +3,9 @@
   "theme": {
     "name": "kanagawa"
   },
+  "tabs": {
+    "mode": "off"
+  },
   "keybinds": {
     "leader": "ctrl+x",
     "session.timeline": "<leader>g",
